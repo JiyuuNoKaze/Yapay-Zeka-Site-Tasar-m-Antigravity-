@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampanya Detayları | DYC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .campaign-header {
+            background-color: var(--color-navy);
+            color: white;
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .campaign-main {
+            padding: 80px 0;
+            background: var(--color-cream);
+        }
+
+        .campaign-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .campaign-sidebar {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid var(--color-red-light);
+        }
+
+        .pricing-option {
+            margin-bottom: 30px;
+        }
+
+        .pricing-option h4 {
+            color: var(--color-navy);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding-bottom: 5px;
+        }
+
+        .pricing-option p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .campaign-hero-img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .forms-section {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .form-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-card h3 {
+            margin-bottom: 25px;
+            color: var(--color-navy);
+            text-align: center;
+        }
+
+        .campaign-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .campaign-form input,
+        .campaign-form select {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 992px) {
+            .campaign-container {
+                grid-template-columns: 1fr;
+            }
+
+            .forms-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo-box">
+                <a href="index.html" class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="var(--color-navy)" />
+                        <circle cx="20" cy="20" r="10" stroke="var(--color-red-light)" stroke-width="2" />
+                        <path d="M15 20L20 15L25 20L20 25L15 20Z" fill="var(--color-blue-light)" />
+                    </svg>
+                    <span>DYC</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="courses.html">Kurslar</a></li>
+                <li><a href="events.html">Etkinlikler</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="campaign-header">
+        <div class="container">
+            <h1 id="campaign-title">Özel Kampanya Detayları</h1>
+        </div>
+    </header>
+
+    <main class="campaign-main">
+        <div class="container">
+            <div class="campaign-container">
+                <aside class="campaign-sidebar">
+                    <h3>Ödeme Detayları</h3>
+                    <div class="pricing-option">
+                        <h4>Kredi Kartı Seçeneği</h4>
+                        <p>Seçili bankalarda 12 aya varan %0 faizli taksit imkanı. Her ödemede %5 sadakat puanı kazanın.
+                        </p>
+                    </div>
+                    <div class="pricing-option">
+                        <h4>Nakit Seçeneği</h4>
+                        <p>Tam nakit ödemelerde toplam fiyat üzerinden %15 indirim kazanın. Anında aktivasyon ve
+                            öncelikli destek dahildir.</p>
+                    </div>
+                </aside>
+                <div class="campaign-content">
+                    <img id="campaign-img"
+                        src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070"
+                        alt="Kampanya Görseli" class="campaign-hero-img">
+                </div>
+            </div>
+
+            <div class="forms-section">
+                <!-- KAYIT FORMU -->
+                <div class="form-card">
+                    <h3>Hızlı Kayıt</h3>
+                    <form class="campaign-form">
+                        <input type="text" placeholder="Ad" required>
+                        <input type="text" placeholder="Soyad" required>
+                        <input type="email" placeholder="E-posta" required>
+                        <input type="tel" placeholder="Telefon Numarası" required>
+                        <button type="submit" class="btn-primary">Şimdi Kaydol</button>
+                    </form>
+                </div>
+                <!-- BAŞVURU FORMU -->
+                <div class="form-card">
+                    <h3>Detaylı Başvuru</h3>
+                    <form class="campaign-form">
+                        <select required>
+                            <option value="">Bölüm Seçiniz</option>
+                            <option value="coding">Yazılım Geliştirme</option>
+                            <option value="art">Dijital Sanatlar</option>
+                            <option value="esports">E-Spor</option>
+                        </select>
+                        <input type="text" placeholder="En Son Mezuniyet Derecesi" required>
+                        <textarea placeholder="Bize neden katılmak istiyorsunuz?" rows="3"></textarea>
+                        <button type="submit" class="btn-primary">Başvuruyu Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom grid-3">
+                <div class="footer-nav">
+                    <h4>Navigasyon</h4>
+                    <ul>
+                        <li><a href="index.html">Anasayfa</a></li>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                    </ul>
+                </div>
+                <div class="footer-refs">
+                    <h4>Referanslar</h4>
+                    <ul>
+                        <li>İzmir Büyükşehir Belediyesi</li>
+                    </ul>
+                </div>
+                <div class="footer-tag">
+                    <p>&copy; 2026 DYC.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Başa Dön"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="main.js"></script>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const campaignId = urlParams.get('id');
+        const titles = {
+            '1': 'Full-Stack Yazılım Geliştirme Kampı 2026',
+            '2': 'Yaz Dönemi Dijital Sanat Atölyesi',
+            '3': 'Gençlik E-Spor Turnuvası'
+        };
+        const imgs = {
+            '1': 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070',
+            '2': 'https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1964',
+            '3': 'https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070'
+        };
+        if (campaignId && titles[campaignId]) {
+            document.getElementById('campaign-title').innerText = titles[campaignId];
+            document.getElementById('campaign-img').src = imgs[campaignId];
+        }
+    </script>
+</body>
+
+</html>

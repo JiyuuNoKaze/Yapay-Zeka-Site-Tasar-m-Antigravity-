@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYC | Dijital Gençlik Merkezi</title>
+    <meta name="description"
+        content="Dijital Gençlik Merkezi'ne hoş geldiniz - İzmir'de inovasyon, teknoloji ve yaratıcılığın merkezi. Yazılım kamplarımızı, dijital sanat atölyelerimizi ve modern iş birliği alanlarımızı keşfedin.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- YAPIŞKAN NAVİGASYON -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo-box">
+                <a href="index.html" class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="var(--color-navy)" />
+                        <path d="M10 10H30V30H10V10Z" fill="url(#logo-grad)" fill-opacity="0.2" />
+                        <circle cx="20" cy="20" r="10" stroke="var(--color-red-light)" stroke-width="2" />
+                        <path d="M15 20L20 15L25 20L20 25L15 20Z" fill="var(--color-blue-light)" />
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="var(--color-red-dark)" />
+                                <stop offset="1" stop-color="var(--color-blue-light)" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>DYC</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Anasayfa</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="courses.html">Kurslar</a></li>
+                <li><a href="events.html">Etkinlikler</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html" id="login-link" title="Giriş Yap"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" id="cart-link" title="Sepetim"><i class="fa-solid fa-cart-shopping"></i></a>
+                <button class="mobile-menu-toggle" id="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO BÖLÜMÜ -->
+        <section id="hero">
+            <div class="slider" id="hero-slider">
+                <div class="slide active"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=2070')">
+                    <div class="hero-content">
+                        <h1>Yeni Nesil Teknoloji Liderlerini Güçlendiriyoruz</h1>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070')">
+                    <div class="hero-content">
+                        <h1>Dijital Sanat ve Yaratıcı Kodlama ile İnovasyon</h1>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070')">
+                    <div class="hero-content">
+                        <h1>Geleceği Her Seferinde Bir Satır Kodla İnşa Ediyoruz</h1>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-arrow prev" id="prev-slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-arrow next" id="next-slide"><i class="fa-solid fa-chevron-right"></i></button>
+
+            <div class="slider-indicators">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </section>
+
+        <!-- KAMPANYA KARTLARI BÖLÜMÜ -->
+        <section id="campaigns" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Güncel Kampanyalar</h2>
+                <div class="campaign-grid">
+                    <a href="campaign.html?id=1" class="campaign-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070"
+                                alt="Yazılım Kampı">
+                        </div>
+                        <div class="card-body">
+                            <h3>Full-Stack Yazılım Geliştirme</h3>
+                            <p class="campaign-date">Başlangıç: 15 Mart 2026</p>
+                        </div>
+                    </a>
+                    <a href="campaign.html?id=2" class="campaign-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1964"
+                                alt="Dijital Sanat Sınıfı">
+                        </div>
+                        <div class="card-body">
+                            <h3>Yaz Dönemi Dijital Sanat Atölyesi</h3>
+                            <p class="campaign-date">Başlangıç: 1 Haziran 2026</p>
+                        </div>
+                    </a>
+                    <a href="campaign.html?id=3" class="campaign-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070"
+                                alt="E-Spor Turnuvası">
+                        </div>
+                        <div class="card-body">
+                            <h3>Gençlik E-Spor Turnuvası</h3>
+                            <p class="campaign-date">Etkinlik Tarihi: 12 Ağustos 2026</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERİ BÖLÜMÜ -->
+        <section id="gallery" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Merkezimizden Kareler</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072"
+                            alt="Çalışma Alanı" class="gallery-thumb">
+                        <div class="overlay"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=2020"
+                            alt="İleri Teknoloji Laboratuvarı" class="gallery-thumb">
+                        <div class="overlay"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070"
+                            alt="Yaratıcı Merkez" class="gallery-thumb">
+                        <div class="overlay"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070"
+                            alt="Öğrenci Toplantısı" class="gallery-thumb">
+                        <div class="overlay"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BİLGİ VE ETKİLEŞİM -->
+        <section id="info-interaction" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Bilgi ve İletişim</h2>
+
+                <!-- Stats Row (Daha Göze Güzel ve Yatay) -->
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="1250">0</span>
+                            <p>Haftalık Ziyaretçi</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="45">0</span>
+                            <p>Devam Eden Kurslar</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="890">0</span>
+                            <p>Sertifikalı Gençler</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-content-grid">
+                    <!-- Konum Kartı -->
+                    <div class="info-card address-card">
+                        <h3><i class="fa-solid fa-map-location-dot"></i> Konumumuz</h3>
+                        <div class="address-details">
+                            <p><strong><i class="fa-solid fa-building"></i> Merkez Hub:</strong> İnovasyon Kulesi, Kat 5
+                            </p>
+                            <p><strong><i class="fa-solid fa-location-arrow"></i> Adres:</strong> Konak, İzmir</p>
+                            <p><strong><i class="fa-solid fa-clock"></i> Çalışma Saatleri:</strong> 09:00 - 21:00</p>
+                        </div>
+                        <div class="map-wrapper">
+                            <div class="map-placeholder">
+                                <i class="fa-solid fa-map"></i>
+                                <span>İnteraktif Harita Görünümü</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Kartı -->
+                    <div class="info-card form-card">
+                        <h3><i class="fa-solid fa-pen-to-square"></i> İstek ve Şikayet</h3>
+                        <form id="contact-form" class="horizontal-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Ad Soyad</label>
+                                    <input type="text" placeholder="Örn: Ahmet Yılmaz" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>E-posta</label>
+                                    <input type="email" placeholder="Örn: ahmet@dyc.org" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Mesajınız</label>
+                                <textarea placeholder="Sorularınızı veya görüşlerinizi buraya yazın..." rows="4"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Hızla Gönder <i
+                                    class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ALT BİLGİ (FOOTER) -->
+    <footer id="main-footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom grid-3">
+                <div class="footer-nav">
+                    <h4>Navigasyon</h4>
+                    <ul>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                        <li><a href="courses.html">Tüm Kurslar</a></li>
+                        <li><a href="privacy.html">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+                <div class="footer-refs">
+                    <h4>Referanslar</h4>
+                    <ul>
+                        <li>İzmir Büyükşehir Belediyesi</li>
+                        <li>Dijital Kültür Vakfı</li>
+                        <li>Teknoloji İnovasyon Grubu</li>
+                    </ul>
+                </div>
+                <div class="footer-tag">
+                    <p>&copy; 2026 Dijital Gençlik Merkezi. Gelecek için Tasarlandı.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GALERİ MODALI -->
+    <div id="gallery-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <!-- BAŞA DÖN BUTONU -->
+    <button id="back-to-top" title="Başa Dön">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
